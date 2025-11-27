@@ -13,7 +13,7 @@
     "ionic:serve": "ionic-app-scripts serve"
   },
   "dependencies": {
-    "@angular/common": "12.1.0",
+    "@angular/common": "19.2.16",
     "@angular/compiler": "12.1.0",
     "@angular/compiler-cli": "12.1.0",
     "@angular/core": "12.1.0",
